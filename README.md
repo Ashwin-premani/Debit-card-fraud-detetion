@@ -35,7 +35,7 @@ The evaluation showed that the **XGBoost Classifier** provided the best performa
 
 | Model | ROC AUC Score | Accuracy | Fraud Recall |
 | :--- | :--- | :--- | :--- |
-| **XGBoost** | **0.998** | **100%** | **0.87** |
+| **XGBoost** | **0.998** | **98%** | **0.87** |
 | Logistic Regression| 0.862 | 95% | 0.77 |
 | Random Forest | - | - | - |
 
